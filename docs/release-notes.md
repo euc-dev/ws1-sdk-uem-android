@@ -28,6 +28,22 @@ dependencies {
     implementation("com.airwatch.android:awnetworklibrary:${airwatchVersion}")
 }
 ```
+## Workspace ONE SDK 26.11 for Android
+
+### What's New
+- Updated to target Android 17 (API level 37) for enhanced security and reliability.
+- Updated OpenSSL to 3.5.9, Netty to 4.2.21 and Kotlin to 2.4.20 for improved security and platform compatibility.
+- Improved memory safety, connectivity stability, and vulnerability management to enhance overall application reliability and security.
+
+### Resolved Issues
+- Resolved an app startup failure affecting apps targeting API 37 on Android 17 devices. See [KB 6001484](https://ikb.omnissa.com/s/article/6001484) for details.
+
+### Compatibility
+- Android 8.0+ (i.e., API 26)
+- Workspace ONE UEM Console 2410+
+- Android Studio Panda 3 | 2025.3.3 Patch 1 with Android Gradle Plugin (AGP) 9.1.1+
+- JDK version 17
+
 ## Workspace ONE SDK 26.09 for Android
 
 ### What's New
